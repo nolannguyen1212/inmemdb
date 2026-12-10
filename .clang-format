@@ -1,7 +1,14 @@
 BasedOnStyle: Google
 IndentWidth: 4
 AccessModifierOffset: -4
-ColumnLimit: 100
+ColumnLimit: 75
+BreakStringLiterals: false
 AllowShortFunctionsOnASingleLine: None
 AllowShortLambdasOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
+InsertBraces: true
 SeparateDefinitionBlocks: Always
