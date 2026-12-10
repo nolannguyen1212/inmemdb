@@ -11,3 +11,5 @@ make && ./build/plain/memkv
 ```
 
 Sanitizers: `make SAN=asan` (address + undefined) or `make SAN=tsan`.
+
+Test: `make test` (requires GoogleTest and pkg-config), or `make test SAN=asan`.
