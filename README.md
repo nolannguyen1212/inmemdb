@@ -1,6 +1,4 @@
-# memkv-cpp
-
-![ci](https://github.com/nolannguyen1212/memkv-cpp/actions/workflows/ci.yml/badge.svg)
+# inmemdb
 
 An in-memory key-value store written in C++20.
 
