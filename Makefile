@@ -18,7 +18,7 @@ TESTS    := $(wildcard tests/*_test.cpp)
 TESTBINS := $(TESTS:tests/%.cpp=$(BUILD)/tests/%)
 GTEST     = $(shell pkg-config --cflags --libs gtest_main)
 
-$(BUILD)/memkv: src/server/main.cpp $(HEADERS)
+$(BUILD)/inmemdb: src/server/main.cpp $(HEADERS)
 	@mkdir -p $(dir $@)
 	$(CXX) $(CXXFLAGS) $< -o $@
 

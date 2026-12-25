@@ -2,7 +2,7 @@
 
 #include <gtest/gtest.h>
 
-using namespace memkv::protocol;
+using namespace inmemdb::protocol;
 
 namespace {
 

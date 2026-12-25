@@ -5,7 +5,7 @@ An in-memory key-value store written in C++20.
 ## Build
 
 ```sh
-make && ./build/plain/memkv
+make && ./build/plain/inmemdb
 ```
 
 Sanitizers: `make SAN=asan` (address + undefined) or `make SAN=tsan`.

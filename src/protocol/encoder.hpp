@@ -4,7 +4,7 @@
 #include <string_view>
 #include <vector>
 
-namespace memkv::protocol {
+namespace inmemdb::protocol {
 
 std::string SimpleString(std::string_view s) {
     return "+" + std::string(s) + "\r\n";
@@ -35,4 +35,4 @@ std::string Array(const std::vector<std::string>& encoded) {
     return out;
 }
 
-}  // namespace memkv::protocol
+}  // namespace inmemdb::protocol

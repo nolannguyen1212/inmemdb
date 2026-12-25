@@ -4,7 +4,7 @@
 #include <string>
 #include <vector>
 
-namespace memkv::protocol {
+namespace inmemdb::protocol {
 
 enum class ParseStatus {
     kOk,
@@ -89,4 +89,4 @@ ParseResult ParseCommand(const std::string& buffer) {
     return result;
 }
 
-}  // namespace memkv::protocol
+}  // namespace inmemdb::protocol

@@ -8,7 +8,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y libgtest-dev pkg-config
       - run: make SAN=asan WERROR=1
-      - run: ./build/asan/memkv
+      - run: ./build/asan/inmemdb
       - run: make test SAN=asan WERROR=1
 
   format:
